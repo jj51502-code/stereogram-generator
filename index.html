@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Advanced Stereogram Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="ui">
+    <h1>Advanced Stereogram Generator</h1>
+
+    <!-- Depth Map -->
+    <label>Depth Map (灰階)</label>
+    <input type="file" id="depthInput" accept="image/*"><br><br>
+
+    <!-- Background Pattern -->
+    <label>Background Pattern</label>
+    <input type="file" id="patternInput" accept="image/*"><br><br>
+
+    <!-- Controls -->
+    <label>Background Scale</label>
+    <input type="range" id="bgScaleSlider" min="0.1" max="5" step="0.1" value="1"><br><br>
+
+    <label>Repeats</label>
+    <input type="range" id="repeatsSlider" min="1" max="20" value="5"><br><br>
+
+    <label>Strength (Depth Displacement)</label>
+    <input type="range" id="strengthSlider" min="10" max="100" value="40"><br><br>
+
+    <label>Smoothing</label>
+    <input type="range" id="smoothSlider" min="0" max="10" value="2"><br><br>
+
+    <label>Brightness</label>
+    <input type="range" id="brightnessSlider" min="0" max="2" step="0.01" value="1"><br><br>
+
+    <label>Gamma</label>
+    <input type="range" id="gammaSlider" min="0.1" max="3" step="0.01" value="1"><br><br>
+
+    <button id="generateBtn">Generate Stereogram</button>
+    <button id="downloadBtn">Download Image</button>
+</div>
+
+<canvas id="canvas"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
